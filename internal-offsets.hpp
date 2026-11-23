@@ -1,6 +1,6 @@
 // Executor internal RVAs — Valkz Dumper
-// Roblox: version-2c6fd5e09aaf4cfa
-// Resolved: 64
+// Roblox: unknown
+// Resolved: 129
 
 #pragma once
 #define NOMINMAX
@@ -14,31 +14,33 @@ struct lua_State;
 namespace RBX
 {
     // [Core]
-    inline const uintptr_t CastArgs = REBASE_RBX(0x3F93510);
-    inline const uintptr_t FireTouchInterest = REBASE_RBX(0xA566E0);
-    inline const uintptr_t GetCapabilities = REBASE_RBX(0x1CA46D0);
+    inline const uintptr_t CastArgs = REBASE_RBX(0x422A710);
+    inline const uintptr_t FireTouchInterest = REBASE_RBX(0x1597020);
+    inline const uintptr_t GetCapabilities = REBASE_RBX(0x1D18C30);
     inline const uintptr_t GetCurrentThreadIdentity = REBASE_RBX(0x40D2A40);
     inline const uintptr_t GetIdentityStruct = REBASE_RBX(0x4170);
-    inline const uintptr_t GetLuaState = REBASE_RBX(0x787CF0);
-    inline const uintptr_t GetProperty = REBASE_RBX(0x1CA2B00);
+    inline const uintptr_t GetLuaState = REBASE_RBX(0x42D3B20);
+    inline const uintptr_t GetProperty = REBASE_RBX(0x1D16EE0);
+    inline const uintptr_t GetPropertyData = REBASE_RBX(0x1D1A730);
+    inline const uintptr_t GetTlsPointer = REBASE_RBX(0xC700);
     inline const uintptr_t Impersonator = REBASE_RBX(0x2C608B0);
-    inline const uintptr_t KTable = REBASE_RBX(0x7FAF260);
-    inline const uintptr_t LuaVM_Load = REBASE_RBX(0x4021B10);
-    inline const uintptr_t Luau_Execute = REBASE_RBX(0x26BDA30);
-    inline const uintptr_t NewInstance = REBASE_RBX(0x47877F0);
-    inline const uintptr_t OpCodeLookupTable = REBASE_RBX(0x6D45820);
-    inline const uintptr_t Print = REBASE_RBX(0x1C68FE0);
-    inline const uintptr_t PushInstance = REBASE_RBX(0x4013BA0);
-    inline const uintptr_t ScriptContextResume = REBASE_RBX(0x40CBD40);
+    inline const uintptr_t KTable = REBASE_RBX(0x85FEA80);
+    inline const uintptr_t LuaVM_Load = REBASE_RBX(0x42C8020);
+    inline const uintptr_t Luau_Execute = REBASE_RBX(0x26A91B0);
+    inline const uintptr_t NewInstance = REBASE_RBX(0x45CFB70);
+    inline const uintptr_t OpCodeLookupTable = REBASE_RBX(0x7419400);
+    inline const uintptr_t Print = REBASE_RBX(0x1CD77F0);
+    inline const uintptr_t PushInstance = REBASE_RBX(0x42B6E70);
+    inline const uintptr_t ScriptContextResume = REBASE_RBX(0x4379900);
     inline const uintptr_t epochTime = REBASE_RBX(0x4781D40);
     inline const uintptr_t get_tss_data = REBASE_RBX(0x4170);
-    inline const uintptr_t loadsafe = REBASE_RBX(0x41DCFC0);
     inline const uintptr_t luavm__load = REBASE_RBX(0x40D2498);
 
     // [TaskScheduler]
-    inline const uintptr_t RawScheduler = REBASE_RBX(0x8DA5D98);
+    inline const uintptr_t Pointer = REBASE_RBX(0x8F1E408);
+    inline const uintptr_t RawScheduler = REBASE_RBX(0x8C9D698);
     inline const uintptr_t TaskCancel = REBASE_RBX(0x41876F0);
-    inline const uintptr_t TaskDefer = REBASE_RBX(0x4186980);
+    inline const uintptr_t TaskDefer = REBASE_RBX(0x43BAAD0);
     inline const uintptr_t TaskDelay = REBASE_RBX(0x4187180);
     inline const uintptr_t TaskDesynchronize = REBASE_RBX(0x4185DB0);
     inline const uintptr_t TaskSchedulerTargetFps = REBASE_RBX(0x80993C8);
@@ -47,48 +49,119 @@ namespace RBX
     inline const uintptr_t TaskWait = REBASE_RBX(0x4187480);
 
     // [Input]
-    inline const uintptr_t FireMouseClick = REBASE_RBX(0x24C5B0);
-    inline const uintptr_t FireMouseHoverEnter = REBASE_RBX(0x3AC58F0);
-    inline const uintptr_t FireMouseHoverLeave = REBASE_RBX(0x3AC5A90);
-    inline const uintptr_t FireProximityPrompt = REBASE_RBX(0x309BD00);
-    inline const uintptr_t FireRightMouseClick = REBASE_RBX(0x24C730);
+    inline const uintptr_t FireMouseClick = REBASE_RBX(0x3CC86D0);
+    inline const uintptr_t FireMouseHoverEnter = REBASE_RBX(0x3CC9C40);
+    inline const uintptr_t FireMouseHoverLeave = REBASE_RBX(0x3CC9DE0);
+    inline const uintptr_t FireProximityPrompt = REBASE_RBX(0x312A6F0);
+    inline const uintptr_t FireRightMouseClick = REBASE_RBX(0x3CC8870);
 
     // [Luau]
-    inline const uintptr_t LuaH_dummynode = REBASE_RBX(0x62F6EC8);
-    inline const uintptr_t LuaO_nilobject = REBASE_RBX(0x62F7418);
-    inline const uintptr_t luaB_error = REBASE_RBX(0x26E6810);
-    inline const uintptr_t luaB_gcinfo = REBASE_RBX(0x26EA470);
-    inline const uintptr_t luaB_getfenv = REBASE_RBX(0x26E7E70);
-    inline const uintptr_t luaB_getmetatable = REBASE_RBX(0x26E7250);
-    inline const uintptr_t luaB_print = REBASE_RBX(0x26E63C0);
-    inline const uintptr_t luaB_rawequal = REBASE_RBX(0x26E8160);
-    inline const uintptr_t luaB_rawget = REBASE_RBX(0x26E8270);
-    inline const uintptr_t luaB_rawlen = REBASE_RBX(0x26EA3D0);
-    inline const uintptr_t luaB_rawset = REBASE_RBX(0x26E87C0);
-    inline const uintptr_t luaB_select = REBASE_RBX(0x26EBBF0);
-    inline const uintptr_t luaB_setfenv = REBASE_RBX(0x26E7F30);
-    inline const uintptr_t luaB_setmetatable = REBASE_RBX(0x26E73D0);
-    inline const uintptr_t luaB_tonumber = REBASE_RBX(0x26E6490);
-    inline const uintptr_t luaB_tostring = REBASE_RBX(0x26ECA00);
-    inline const uintptr_t luaB_type = REBASE_RBX(0x26EA490);
-    inline const uintptr_t luaB_typeof = REBASE_RBX(0x26EAA90);
-    inline const uintptr_t luaC_step = REBASE_RBX(0x26BC760);
-    inline const uintptr_t luaD_throw = REBASE_RBX(0x26ADAD0);
+    inline const uintptr_t LuaH_dummynode = REBASE_RBX(0x69767A8);
+    inline const uintptr_t LuaO_nilobject = REBASE_RBX(0x69919C8);
+    inline const uintptr_t dumpgco = REBASE_RBX(0x26A5300);
+    inline const uintptr_t loadsafe = REBASE_RBX(0x2691BD0);
+    inline const uintptr_t luaB_assert = REBASE_RBX(0x5AAE900);
+    inline const uintptr_t luaB_error = REBASE_RBX(0x5AA9350);
+    inline const uintptr_t luaB_gcinfo = REBASE_RBX(0x5AAC780);
+    inline const uintptr_t luaB_getfenv = REBASE_RBX(0x5AAAE00);
+    inline const uintptr_t luaB_getmetatable = REBASE_RBX(0x5AAA290);
+    inline const uintptr_t luaB_newproxy = REBASE_RBX(0x5AAF4F0);
+    inline const uintptr_t luaB_next = REBASE_RBX(0x5AADE60);
+    inline const uintptr_t luaB_print = REBASE_RBX(0x5AA8F00);
+    inline const uintptr_t luaB_rawequal = REBASE_RBX(0x5AAB0F0);
+    inline const uintptr_t luaB_rawget = REBASE_RBX(0x5AAB200);
+    inline const uintptr_t luaB_rawlen = REBASE_RBX(0x5AAC6E0);
+    inline const uintptr_t luaB_rawset = REBASE_RBX(0x5AABB70);
+    inline const uintptr_t luaB_select = REBASE_RBX(0x5AAE9B0);
+    inline const uintptr_t luaB_setfenv = REBASE_RBX(0x5AAAEC0);
+    inline const uintptr_t luaB_setmetatable = REBASE_RBX(0x5AAA420);
+    inline const uintptr_t luaB_tonumber = REBASE_RBX(0x5AA8FC0);
+    inline const uintptr_t luaB_tostring = REBASE_RBX(0x5AAF490);
+    inline const uintptr_t luaB_type = REBASE_RBX(0x5AAC7A0);
+    inline const uintptr_t luaB_typeof = REBASE_RBX(0x5AAD300);
+    inline const uintptr_t luaC_dump = REBASE_RBX(0x43E4C70);
+    inline const uintptr_t luaC_init = REBASE_RBX(0x26C41A0);
+    inline const uintptr_t luaC_step = REBASE_RBX(0x268F7F0);
+    inline const uintptr_t luaD_throw = REBASE_RBX(0x266A470);
+    inline const uintptr_t luaF_freeproto = REBASE_RBX(0x26A2FC0);
+    inline const uintptr_t luaG_runerror = REBASE_RBX(0x26A17A0);
+    inline const uintptr_t luaH_clone = REBASE_RBX(0x269D780);
+    inline const uintptr_t luaL_argerror = REBASE_RBX(0x2673020);
+    inline const uintptr_t luaL_error = REBASE_RBX(0x2674070);
+    inline const uintptr_t luaL_getmetafield = REBASE_RBX(0x2676B50);
+    inline const uintptr_t luaM_visitgco = REBASE_RBX(0x26C3600);
+    inline const uintptr_t luaO_pushfstring = REBASE_RBX(0x26A0320);
+    inline const uintptr_t luaV_gettable = REBASE_RBX(0x2685A40);
+    inline const uintptr_t lua_checkstack = REBASE_RBX(0x26642E0);
+    inline const uintptr_t lua_error = REBASE_RBX(0x2668580);
+    inline const uintptr_t lua_newstate = REBASE_RBX(0x2672AA0);
     inline const uintptr_t lua_pcall = REBASE_RBX(0x26B8F80);
+    inline const uintptr_t lua_pushfstring = REBASE_RBX(0x2665690);
+    inline const uintptr_t lua_resume = REBASE_RBX(0x266FF70);
+    inline const uintptr_t newpage = REBASE_RBX(0x26C3910);
+    inline const uintptr_t pseudo2addr = REBASE_RBX(0x2664140);
+    inline const uintptr_t require_bypass_fn = REBASE_RBX(0x4389CA0);
+    inline const uintptr_t tclone = REBASE_RBX(0x26D2890);
 
     // [Connection]
-    inline const uintptr_t DisconnectConnection = REBASE_RBX(0x337D430);
+    inline const uintptr_t DisconnectConnection = REBASE_RBX(0x4297720);
 
     // [Globals]
     inline const uintptr_t BytecodeSignSeedPtr = REBASE_RBX(0x7981C58);
-    inline const uintptr_t FFlagListPointer = REBASE_RBX(0x876CCC8);
-    inline const uintptr_t FakeDataModelPointer = REBASE_RBX(0x8E16368);
-    inline const uintptr_t IdentityPtr = REBASE_RBX(0x8051178);
-    inline const uintptr_t VisualEnginePointer = REBASE_RBX(0x8896B98);
+    inline const uintptr_t FFlagListPointer = REBASE_RBX(0x865E868);
+    inline const uintptr_t FakeDataModelPointer = REBASE_RBX(0x8D06600);
+    inline const uintptr_t IdentityPtr = REBASE_RBX(0x862AC48);
     inline const uintptr_t VmLoadTimerTls = REBASE_RBX(0x8386220);
 
     // [Crash]
     inline const uintptr_t FLogHook = REBASE_RBX(0x876CDA0);
     inline const uintptr_t RBXCrash = REBASE_RBX(0x876CD90);
+
+    // [FFlags]
+    inline const uintptr_t BooleanType = REBASE_RBX(0x7147908);
+    inline const uintptr_t BooleanValueType = REBASE_RBX(0x71477F0);
+    inline const uintptr_t GetFFlag = REBASE_RBX(0x498A7C0);
+    inline const uintptr_t IntegerType = REBASE_RBX(0x7147A20);
+    inline const uintptr_t IntegerValueType = REBASE_RBX(0x7147B38);
+    inline const uintptr_t SetFFlag = REBASE_RBX(0x4989CC0);
+
+    // [PropertyValue]
+    inline const uintptr_t AssetContentMapDtor = REBASE_RBX(0xA2BC20);
+    inline const uintptr_t NetAssetRefDtor = REBASE_RBX(0x1C23F40);
+    inline const uintptr_t OperatorDelete = REBASE_RBX(0x4955AC0);
+
+    // [Raknet]
+    inline const uintptr_t ConvertItemEnumToString = REBASE_RBX(0x47A4370);
+    inline const uintptr_t Encrypt = REBASE_RBX(0x2790A0C);
+    inline const uintptr_t HandleConnectionState = REBASE_RBX(0x483E690);
+    inline const uintptr_t ProcessNetworkPacket = REBASE_RBX(0x2774B20);
+    inline const uintptr_t RakPeerReceive = REBASE_RBX(0x275FC20);
+    inline const uintptr_t RakPeerVTable = REBASE_RBX(0x704EE60);
+    inline const uintptr_t Receive = REBASE_RBX(0x278A600);
+    inline const uintptr_t ReliabilityLayerSend = REBASE_RBX(0x278D070);
+    inline const uintptr_t ReportNetworkError = REBASE_RBX(0x483B8D0);
+    inline const uintptr_t Send = REBASE_RBX(0x2768720);
+    inline const uintptr_t SendPacketsToSelf = REBASE_RBX(0x275E110);
+    inline const uintptr_t UpdateNetworkLoop = REBASE_RBX(0x275E520);
+
+    // [RbxTransport]
+    inline const uintptr_t AppDestructor = REBASE_RBX(0x2077560);
+    inline const uintptr_t AppReceive = REBASE_RBX(0x2071EB0);
+    inline const uintptr_t AppReceiveMaxBytes = REBASE_RBX(0x20727F0);
+    inline const uintptr_t AppRtti = REBASE_RBX(0x777FA58);
+    inline const uintptr_t AppSend = REBASE_RBX(0x2071AE0);
+    inline const uintptr_t AppVTable = REBASE_RBX(0x70420D0);
+    inline const uintptr_t ClientChannelConfig = REBASE_RBX(0x39CE100);
+    inline const uintptr_t ClientDestructor = REBASE_RBX(0x39CE300);
+    inline const uintptr_t ClientReceive = REBASE_RBX(0x39CEB80);
+    inline const uintptr_t ClientRtti = REBASE_RBX(0x77F7380);
+    inline const uintptr_t ClientSend = REBASE_RBX(0x39CE420);
+    inline const uintptr_t ClientVTable = REBASE_RBX(0x70B4F38);
+    inline const uintptr_t Decrypt = REBASE_RBX(0x2155BF0);
+    inline const uintptr_t FailureFallbackToRbxTransport = REBASE_RBX(0x8135AB8);
+    inline const uintptr_t StreamAppend = REBASE_RBX(0x207B190);
+    inline const uintptr_t StreamCreate = REBASE_RBX(0x526AC40);
+    inline const uintptr_t StreamDestroy = REBASE_RBX(0x203A6B0);
+    inline const uintptr_t UseRbxTransportClient = REBASE_RBX(0x811C498);
 
 } // namespace RBX

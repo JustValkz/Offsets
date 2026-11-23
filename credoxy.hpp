@@ -2,8 +2,8 @@
 #include <cstdint>
 #include <Windows.h>
 
-// Credoxy 0.747.0.7471481 (4ea8e85481e34f46)
-// Live client: version-2c6fd5e09aaf4cfa
+// Credoxy 0.748.0.7481526 (2c6fd5e09aaf4cfa)
+// Live client: unknown
 // Original Credoxy names and namespaces, kept verbatim.
 
 #ifndef REBASE
@@ -15,10 +15,10 @@ namespace Offsets
     inline const uintptr_t GetLuaState = REBASE(0x42D3B20);
     inline const uintptr_t LuaVM_Load = REBASE(0x42C8020);
     inline const uintptr_t OpCodeLookupTable = REBASE(0x7419400);
-    inline const uintptr_t Print = REBASE(0x1CD77F0);
-    inline const uintptr_t ScriptContextResume = REBASE(0x4379900);
-    inline const uintptr_t TaskDefer = REBASE(0x43BAAD0);
-    inline const uintptr_t luaD_throw = REBASE(0x266A470);
+    inline const uintptr_t Print = REBASE(0x1BF4F90);
+    inline const uintptr_t ScriptContextResume = REBASE(0x41D21D0);
+    inline const uintptr_t TaskDefer = REBASE(0x4211E10);
+    inline const uintptr_t luaD_throw = REBASE(0x2551BB0);
 
 namespace Bytecode
 {
@@ -31,13 +31,13 @@ namespace Bytecode
 namespace Capabilities
 {
     inline constexpr uintptr_t Capabilities = 0x28;
-    inline const uintptr_t GetCapabilities = REBASE(0x1D18C30);
+    inline const uintptr_t GetCapabilities = REBASE(0x1C31460);
 
 } // namespace Capabilities
 namespace ClassDescriptor
 {
-    inline const uintptr_t GetProperty = REBASE(0x1D16EE0);
-    inline const uintptr_t GetPropertyData = REBASE(0x1D1A730);
+    inline const uintptr_t GetProperty = REBASE(0x1C2F7D0);
+    inline const uintptr_t GetPropertyData = REBASE(0x1C32C90);
 
 } // namespace ClassDescriptor
 namespace DataModel
@@ -54,8 +54,8 @@ namespace DataModel
 } // namespace DataModel
 namespace ExtraSpace
 {
-    inline constexpr uintptr_t RequireBypass = 0xC30;
-    inline constexpr uintptr_t ScriptContextToResume = 0xA28;
+    inline constexpr uintptr_t RequireBypass = 0xBC4;
+    inline constexpr uintptr_t ScriptContextToResume = 0x9E8;
 
 } // namespace ExtraSpace
 namespace Extras
@@ -65,29 +65,29 @@ namespace Extras
 } // namespace Extras
 namespace FFlags
 {
-    inline const uintptr_t BooleanType = REBASE(0x7297CD0);
-    inline const uintptr_t BooleanValueType = REBASE(0x7298130);
+    inline const uintptr_t BooleanType = REBASE(0x7147908);
+    inline const uintptr_t BooleanValueType = REBASE(0x71477F0);
     inline const uintptr_t FFlagListPointer = REBASE(0x865E868);
-    inline const uintptr_t GetFFlag = REBASE(0x4B69FB0);
-    inline const uintptr_t IntegerType = REBASE(0x7298248);
-    inline const uintptr_t IntegerValueType = REBASE(0x7298018);
-    inline const uintptr_t SetFFlag = REBASE(0x4B694B0);
+    inline const uintptr_t GetFFlag = REBASE(0x498A7C0);
+    inline const uintptr_t IntegerType = REBASE(0x7147A20);
+    inline const uintptr_t IntegerValueType = REBASE(0x7147B38);
+    inline const uintptr_t SetFFlag = REBASE(0x4989CC0);
 
 } // namespace FFlags
 namespace Flags
 {
     inline const uintptr_t FireMouseClick = REBASE(0x3CC86D0);
-    inline const uintptr_t FireMouseHoverEnter = REBASE(0x3CC9C40);
-    inline const uintptr_t FireMouseHoverLeave = REBASE(0x3CC9DE0);
-    inline const uintptr_t FireProximityPrompt = REBASE(0x312A6F0);
-    inline const uintptr_t FireRightMouseClick = REBASE(0x3CC8870);
+    inline const uintptr_t FireMouseHoverEnter = REBASE(0x3B3E030);
+    inline const uintptr_t FireMouseHoverLeave = REBASE(0x3B3E1D0);
+    inline const uintptr_t FireProximityPrompt = REBASE(0x2FC3D70);
+    inline const uintptr_t FireRightMouseClick = REBASE(0x3B3CC60);
 
 } // namespace Flags
 namespace Instance
 {
     inline constexpr uintptr_t ChildrenEnd = 0x8;
     inline constexpr uintptr_t ChildrenStart = 0x70;
-    inline constexpr uintptr_t ClassBase = 0x1B0;
+    inline constexpr uintptr_t ClassBase = 0x1B8;
     inline constexpr uintptr_t ClassDescriptor = 0x18;
     inline constexpr uintptr_t ClassName = 0x8;
     inline constexpr uintptr_t ComponentMap = 0x38;
@@ -106,8 +106,8 @@ namespace Luau
 {
     inline const uintptr_t LuaH_dummynode = REBASE(0x69767A8);
     inline const uintptr_t LuaO_nilobject = REBASE(0x69919C8);
-    inline const uintptr_t Luau_Execute = REBASE(0x26A91B0);
-    inline constexpr uintptr_t ScriptContextToLuaState = 0x220;
+    inline const uintptr_t Luau_Execute = REBASE(0x258E0C0);
+    inline constexpr uintptr_t ScriptContextToLuaState = 0x288;
     inline const uintptr_t dumpgco = REBASE(0x26A5300);
     inline const uintptr_t loadsafe = REBASE(0x2691BD0);
     inline const uintptr_t luaB_assert = REBASE(0x5AAE900);
@@ -160,7 +160,7 @@ namespace Properties
     inline constexpr uintptr_t CallbackThreadOffset = 0x28;
     inline constexpr uintptr_t FunctionRefIdOffset = 0x34;
     inline constexpr uintptr_t LiveThreadRefOffset = 0x10;
-    inline constexpr uintptr_t LuaStateGlobalOffset = 0x60;
+    inline constexpr uintptr_t LuaStateGlobalOffset = 0x68;
 
 } // namespace Properties
 namespace PropertyDescriptor
@@ -172,61 +172,61 @@ namespace PropertyDescriptor
 } // namespace PropertyDescriptor
 namespace PropertyValue
 {
-    inline const uintptr_t AssetContentMapDtor = REBASE(0xA98610);
-    inline const uintptr_t NetAssetRefDtor = REBASE(0x1D0AB80);
-    inline const uintptr_t OperatorDelete = REBASE(0x4B33EF0);
+    inline const uintptr_t AssetContentMapDtor = REBASE(0xA2BC20);
+    inline const uintptr_t NetAssetRefDtor = REBASE(0x1C23F40);
+    inline const uintptr_t OperatorDelete = REBASE(0x4955AC0);
 
 } // namespace PropertyValue
 namespace Raknet
 {
-    inline const uintptr_t ConvertItemEnumToString = REBASE(0x496D630);
-    inline const uintptr_t Encrypt = REBASE(0x28C0C3C);
-    inline const uintptr_t HandleConnectionState = REBASE(0x4A0C8C0);
-    inline const uintptr_t ProcessNetworkPacket = REBASE(0x28A3140);
-    inline const uintptr_t RakPeerReceive = REBASE(0x288E180);
-    inline const uintptr_t RakPeerVTable = REBASE(0x71A0638);
-    inline const uintptr_t Receive = REBASE(0x28BA830);
-    inline const uintptr_t ReliabilityLayerSend = REBASE(0x28BD2A0);
-    inline const uintptr_t ReportNetworkError = REBASE(0x4A09B00);
-    inline const uintptr_t Send = REBASE(0x2896C80);
-    inline const uintptr_t SendPacketsToSelf = REBASE(0x288C670);
-    inline const uintptr_t UpdateNetworkLoop = REBASE(0x28885A0);
+    inline const uintptr_t ConvertItemEnumToString = REBASE(0x47A4370);
+    inline const uintptr_t Encrypt = REBASE(0x2790A0C);
+    inline const uintptr_t HandleConnectionState = REBASE(0x483E690);
+    inline const uintptr_t ProcessNetworkPacket = REBASE(0x2774B20);
+    inline const uintptr_t RakPeerReceive = REBASE(0x275FC20);
+    inline const uintptr_t RakPeerVTable = REBASE(0x704EE60);
+    inline const uintptr_t Receive = REBASE(0x278A600);
+    inline const uintptr_t ReliabilityLayerSend = REBASE(0x278D070);
+    inline const uintptr_t ReportNetworkError = REBASE(0x483B8D0);
+    inline const uintptr_t Send = REBASE(0x2768720);
+    inline const uintptr_t SendPacketsToSelf = REBASE(0x275E110);
+    inline const uintptr_t UpdateNetworkLoop = REBASE(0x275E520);
 
 } // namespace Raknet
 namespace RbxTransport
 {
-    inline const uintptr_t AppDestructor = REBASE(0x2187C80);
-    inline const uintptr_t AppReceive = REBASE(0x2182840);
-    inline const uintptr_t AppReceiveMaxBytes = REBASE(0x2183180);
-    inline const uintptr_t AppRtti = REBASE(0x78C98E0);
-    inline const uintptr_t AppSend = REBASE(0x2182470);
-    inline const uintptr_t AppVTable = REBASE(0x7193940);
-    inline const uintptr_t ClientChannelConfig = REBASE(0x3B526E0);
-    inline const uintptr_t ClientDestructor = REBASE(0x3B528E0);
-    inline const uintptr_t ClientReceive = REBASE(0x3B53110);
-    inline const uintptr_t ClientRtti = REBASE(0x7940758);
-    inline const uintptr_t ClientSend = REBASE(0x3B52A00);
-    inline const uintptr_t ClientVTable = REBASE(0x7206440);
-    inline const uintptr_t Decrypt = REBASE(0x226A180);
-    inline const uintptr_t Encrypt = REBASE(0x2269FD0);
-    inline const uintptr_t FailureFallbackToRbxTransport = REBASE(0x8274A50);
-    inline const uintptr_t StreamAppend = REBASE(0x218B7E0);
-    inline const uintptr_t StreamCreate = REBASE(0x5459D50);
-    inline const uintptr_t StreamDestroy = REBASE(0x214A680);
-    inline const uintptr_t UseRbxTransportClient = REBASE(0x825C600);
+    inline const uintptr_t AppDestructor = REBASE(0x2077560);
+    inline const uintptr_t AppReceive = REBASE(0x2071EB0);
+    inline const uintptr_t AppReceiveMaxBytes = REBASE(0x20727F0);
+    inline const uintptr_t AppRtti = REBASE(0x777FA58);
+    inline const uintptr_t AppSend = REBASE(0x2071AE0);
+    inline const uintptr_t AppVTable = REBASE(0x70420D0);
+    inline const uintptr_t ClientChannelConfig = REBASE(0x39CE100);
+    inline const uintptr_t ClientDestructor = REBASE(0x39CE300);
+    inline const uintptr_t ClientReceive = REBASE(0x39CEB80);
+    inline const uintptr_t ClientRtti = REBASE(0x77F7380);
+    inline const uintptr_t ClientSend = REBASE(0x39CE420);
+    inline const uintptr_t ClientVTable = REBASE(0x70B4F38);
+    inline const uintptr_t Decrypt = REBASE(0x2155BF0);
+    inline const uintptr_t Encrypt = REBASE(0x2155A40);
+    inline const uintptr_t FailureFallbackToRbxTransport = REBASE(0x8135AB8);
+    inline const uintptr_t StreamAppend = REBASE(0x207B190);
+    inline const uintptr_t StreamCreate = REBASE(0x526AC40);
+    inline const uintptr_t StreamDestroy = REBASE(0x203A6B0);
+    inline const uintptr_t UseRbxTransportClient = REBASE(0x811C498);
 
 } // namespace RbxTransport
 namespace Render
 {
     inline constexpr uintptr_t RenderJobToView = 0x1E0;
     inline constexpr uintptr_t RenderViewToDevice = 0x10;
-    inline constexpr uintptr_t RobloxDeviceToSwapChain = 0x88;
+    inline constexpr uintptr_t RobloxDeviceToSwapChain = 0x80;
 
 } // namespace Render
 namespace RobloxThread
 {
     inline const uintptr_t GetTlsPointer = REBASE(0xC700);
-    inline const uintptr_t IdentityPtr = REBASE(0x862AC48);
+    inline const uintptr_t IdentityPtr = REBASE(0x84AED78);
 
 } // namespace RobloxThread
 namespace Scheduler
@@ -246,15 +246,15 @@ namespace Scripts
 namespace Signals
 {
     inline const uintptr_t DisconnectConnection = REBASE(0x4297720);
-    inline const uintptr_t FireTouchInterest = REBASE(0x1597020);
+    inline const uintptr_t FireTouchInterest = REBASE(0x14AE6D0);
 
 } // namespace Signals
 namespace VisualEngine
 {
-    inline constexpr uintptr_t DeviceToSwapChain = 0x88;
+    inline constexpr uintptr_t DeviceToSwapChain = 0x80;
     inline constexpr uintptr_t Dimensions = 0xB10;
     inline constexpr uintptr_t FakeDataModel = 0xAF0;
-    inline const uintptr_t Pointer = REBASE(0x8A11808);
+    inline const uintptr_t Pointer = REBASE(0x8896B98);
     inline constexpr uintptr_t RenderJobToView = 0x1E0;
     inline constexpr uintptr_t RenderView = 0xC50;
     inline constexpr uintptr_t ViewMatrix = 0x1B0;
@@ -263,7 +263,7 @@ namespace VisualEngine
 } // namespace VisualEngine
 namespace reflections
 {
-    inline const uintptr_t CastArgs = REBASE(0x422A710);
+    inline const uintptr_t CastArgs = REBASE(0x408A130);
 
 } // namespace reflections
 namespace signal_offsets
