@@ -3,7 +3,7 @@
 #include <Windows.h>
 
 // Credoxy 0.748.0.7481526 (2c6fd5e09aaf4cfa)
-// Live client: unknown
+// Live client: version-a6be0dc9d0dd480e
 // Original Credoxy names and namespaces, kept verbatim.
 
 #ifndef REBASE
