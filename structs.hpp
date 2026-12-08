@@ -1,5 +1,5 @@
 // fortniteai offsets contract v2
-// Roblox Version: version-a6be0dc9d0dd480e
+// Roblox Version: version-70bb79661b974de9
 #pragma once
 #include <cstdint>
 
@@ -97,20 +97,21 @@ namespace StructOffsets
 
     namespace DataModel
     {
-        constexpr uintptr_t CreatorId = 0x190;
-        constexpr uintptr_t GameId = 0x198;
-        constexpr uintptr_t GameLoaded = 0x5B8;
+        constexpr uintptr_t CreatorId = 0x198;
+        constexpr uintptr_t GameId = 0x1A0;
+        constexpr uintptr_t GameLoaded = 0x5E8;
         constexpr uintptr_t JobId = 0x108;
-        constexpr uintptr_t PlaceId = 0x1A0;
-        constexpr uintptr_t ServerIP = 0x5A0;
+        constexpr uintptr_t PlaceId = 0x1A8;
+        constexpr uintptr_t ServerIP = 0x5D0;
         constexpr uintptr_t Workspace = 0x168;
     }
 
     namespace ExtraSpace
     {
-        constexpr uintptr_t IsCoreScript = 0x168;
+        constexpr uintptr_t CoreState = 0x138;
+        constexpr uintptr_t IsCoreScript = 0x130;
         constexpr uintptr_t RequireBypass = 0xBC4;
-        constexpr uintptr_t ScriptContextToResume = 0x8E0;
+        constexpr uintptr_t ScriptContextToResume = 0x9E8;
         constexpr uintptr_t ScriptContextToState = 0x300;
         constexpr uintptr_t WaitingHybridScriptsJobScriptContext = 0x1C0;
     }
@@ -391,29 +392,29 @@ namespace StructOffsets
     {
         constexpr uintptr_t Ambient = 0xB8;
         constexpr uintptr_t Atmosphere = 0x1C8;
-        constexpr uintptr_t Brightness = 0x100;
+        constexpr uintptr_t Brightness = 0x104;
         constexpr uintptr_t ClockTime = 0xB0;
         constexpr uintptr_t ColorShift_Bottom = 0xC4;
         constexpr uintptr_t ColorShift_Top = 0xD0;
-        constexpr uintptr_t EnvironmentDiffuseScale = 0x104;
-        constexpr uintptr_t EnvironmentSpecularScale = 0x108;
-        constexpr uintptr_t ExposureCompensation = 0x10C;
+        constexpr uintptr_t EnvironmentDiffuseScale = 0x108;
+        constexpr uintptr_t EnvironmentSpecularScale = 0x10C;
+        constexpr uintptr_t ExposureCompensation = 0x110;
         constexpr uintptr_t FogColor = 0xDC;
-        constexpr uintptr_t FogEnd = 0x114;
-        constexpr uintptr_t FogStart = 0x118;
-        constexpr uintptr_t GlobalShadows = 0x124;
+        constexpr uintptr_t FogEnd = 0x118;
+        constexpr uintptr_t FogStart = 0x11C;
+        constexpr uintptr_t GlobalShadows = 0x128;
         constexpr uintptr_t OutdoorAmbient = 0xE8;
-        constexpr uintptr_t ShadowSoftness = 0x128;
+        constexpr uintptr_t ShadowSoftness = 0x12C;
         constexpr uintptr_t Sky = 0x1B8;
     }
 
     namespace LightingParameters
     {
-        constexpr uintptr_t GeographicLatitude = 0x11C;
+        constexpr uintptr_t GeographicLatitude = 0x120;
         constexpr uintptr_t LightColor = 0x14C;
         constexpr uintptr_t LightDirection = 0x158;
         constexpr uintptr_t SkyAmbient = 0x140;
-        constexpr uintptr_t SkyAmbient2 = 0x120;
+        constexpr uintptr_t SkyAmbient2 = 0x124;
         constexpr uintptr_t Source = 0x164;
         constexpr uintptr_t TrueMoonPosition = 0x174;
         constexpr uintptr_t TrueSunPosition = 0x168;
@@ -427,7 +428,7 @@ namespace StructOffsets
     namespace LocalScript
     {
         constexpr uintptr_t Bytecode = 0x178;
-        constexpr uintptr_t Hash = 0x68;
+        constexpr uintptr_t Hash = 0x188;
     }
 
     namespace LuaNode
@@ -453,27 +454,27 @@ namespace StructOffsets
 
     namespace MaterialColors
     {
-        constexpr uintptr_t Asphalt = 0xF0;
-        constexpr uintptr_t Basalt = 0xE7;
-        constexpr uintptr_t Brick = 0xCF;
-        constexpr uintptr_t Cobblestone = 0xF3;
-        constexpr uintptr_t Concrete = 0xCC;
-        constexpr uintptr_t CrackedLava = 0xED;
-        constexpr uintptr_t Glacier = 0xDB;
-        constexpr uintptr_t Grass = 0xC6;
-        constexpr uintptr_t Ground = 0xEA;
-        constexpr uintptr_t Ice = 0xF6;
-        constexpr uintptr_t LeafyGrass = 0xF9;
-        constexpr uintptr_t Limestone = 0xFF;
-        constexpr uintptr_t Mud = 0xE4;
-        constexpr uintptr_t Pavement = 0x102;
-        constexpr uintptr_t Rock = 0xD8;
-        constexpr uintptr_t Salt = 0xFC;
-        constexpr uintptr_t Sand = 0xD2;
-        constexpr uintptr_t Sandstone = 0xE1;
-        constexpr uintptr_t Slate = 0xC9;
-        constexpr uintptr_t Snow = 0xDE;
-        constexpr uintptr_t WoodPlanks = 0xD5;
+        constexpr uintptr_t Asphalt = 0x90;
+        constexpr uintptr_t Basalt = 0x87;
+        constexpr uintptr_t Brick = 0x6F;
+        constexpr uintptr_t Cobblestone = 0x93;
+        constexpr uintptr_t Concrete = 0x6C;
+        constexpr uintptr_t CrackedLava = 0x8D;
+        constexpr uintptr_t Glacier = 0x7B;
+        constexpr uintptr_t Grass = 0x66;
+        constexpr uintptr_t Ground = 0x8A;
+        constexpr uintptr_t Ice = 0x96;
+        constexpr uintptr_t LeafyGrass = 0x99;
+        constexpr uintptr_t Limestone = 0x9F;
+        constexpr uintptr_t Mud = 0x84;
+        constexpr uintptr_t Pavement = 0xA2;
+        constexpr uintptr_t Rock = 0x78;
+        constexpr uintptr_t Salt = 0x9C;
+        constexpr uintptr_t Sand = 0x72;
+        constexpr uintptr_t Sandstone = 0x81;
+        constexpr uintptr_t Slate = 0x69;
+        constexpr uintptr_t Snow = 0x7E;
+        constexpr uintptr_t WoodPlanks = 0x75;
     }
 
     namespace MaterialLayer
@@ -667,16 +668,16 @@ namespace StructOffsets
 
     namespace Player
     {
-        constexpr uintptr_t AccountAge = 0x384;
-        constexpr uintptr_t Character = 0x2C0;
+        constexpr uintptr_t AccountAge = 0x394;
+        constexpr uintptr_t Character = 0x2D0;
         constexpr uintptr_t DisplayName = 0x120;
-        constexpr uintptr_t HealthDisplayDistance = 0x3C0;
-        constexpr uintptr_t LocaleId = 0x760;
-        constexpr uintptr_t MaxZoomDistance = 0x390;
-        constexpr uintptr_t MinZoomDistance = 0x394;
-        constexpr uintptr_t NameDisplayDistance = 0x3D0;
-        constexpr uintptr_t Team = 0x300;
-        constexpr uintptr_t TeamColor = 0x3D8;
+        constexpr uintptr_t HealthDisplayDistance = 0x3D0;
+        constexpr uintptr_t LocaleId = 0x790;
+        constexpr uintptr_t MaxZoomDistance = 0x3A0;
+        constexpr uintptr_t MinZoomDistance = 0x3A4;
+        constexpr uintptr_t NameDisplayDistance = 0x3E0;
+        constexpr uintptr_t Team = 0x310;
+        constexpr uintptr_t TeamColor = 0x3EC;
         constexpr uintptr_t UserId = 0xB8;
     }
 
@@ -774,12 +775,12 @@ namespace StructOffsets
     namespace ProximityPrompt
     {
         constexpr uintptr_t ActionText = 0x98;
-        constexpr uintptr_t Enabled = 0x11E;
-        constexpr uintptr_t HoldDuration = 0x108;
-        constexpr uintptr_t KeyboardKeyCode = 0x10C;
-        constexpr uintptr_t MaxActivationDistance = 0x110;
-        constexpr uintptr_t ObjectText = 0xB8;
-        constexpr uintptr_t RequiresLineOfSight = 0x11F;
+        constexpr uintptr_t Enabled = 0x13E;
+        constexpr uintptr_t HoldDuration = 0x128;
+        constexpr uintptr_t KeyboardKeyCode = 0x12C;
+        constexpr uintptr_t MaxActivationDistance = 0x130;
+        constexpr uintptr_t ObjectText = 0xD8;
+        constexpr uintptr_t RequiresLineOfSight = 0x13F;
     }
 
     namespace RenderView
@@ -793,7 +794,7 @@ namespace StructOffsets
         constexpr uintptr_t InstanceDefiningCapabilities = 0x88;
         constexpr uintptr_t _container = 0x8;
         constexpr uintptr_t actor = 0x78;
-        constexpr uintptr_t capabilities = 0x68;
+        constexpr uintptr_t capabilities = 0x48;
         constexpr uintptr_t field_0x28 = 0x28;
         constexpr uintptr_t field_0x40 = 0x40;
         constexpr uintptr_t field_0x50 = 0x50;
@@ -807,16 +808,11 @@ namespace StructOffsets
         constexpr uintptr_t field_0xa8 = 0xA8;
         constexpr uintptr_t field_0xb0 = 0xB0;
         constexpr uintptr_t gap_0 = 0xA5;
-        constexpr uintptr_t identity = 0x48;
+        constexpr uintptr_t identity = 0x30;
         constexpr uintptr_t next = 0x0;
         constexpr uintptr_t prev = 0x10;
-        constexpr uintptr_t script = 0x58;
+        constexpr uintptr_t script = 0x68;
         constexpr uintptr_t shared = 0x18;
-    }
-
-    namespace ScriptContext
-    {
-        constexpr uintptr_t RequireBypass = 0xBC4;
     }
 
     namespace Seat
@@ -907,11 +903,12 @@ namespace StructOffsets
 
     namespace TaskScheduler
     {
+        constexpr uintptr_t Fps = 0xB0;
         constexpr uintptr_t JobEnd = 0xD0;
         constexpr uintptr_t JobName = 0x18;
         constexpr uintptr_t JobStart = 0xC8;
-        constexpr uintptr_t JobTypeName = 0xF8;
-        constexpr uintptr_t Pointer = 0x8F17A58;
+        constexpr uintptr_t JobTypeName = 0x18;
+        constexpr uintptr_t Pointer = 0x9AAE938;
         constexpr uintptr_t ScriptContext = 0x1B8;
         constexpr uintptr_t TaskSchedulerTargetFps = 0x8104130;
     }
@@ -943,62 +940,62 @@ namespace StructOffsets
     namespace TextButton
     {
         constexpr uintptr_t AutoButtonColor = 0x6AC;
-        constexpr uintptr_t ContentText = 0xA48;
+        constexpr uintptr_t ContentText = 0xA50;
         constexpr uintptr_t Font = 0x1140;
-        constexpr uintptr_t LineHeight = 0xB60;
-        constexpr uintptr_t LocalizedText = 0xA48;
-        constexpr uintptr_t MaxVisibleGraphemes = 0xD7C;
+        constexpr uintptr_t LineHeight = 0xB68;
+        constexpr uintptr_t LocalizedText = 0xA50;
+        constexpr uintptr_t MaxVisibleGraphemes = 0xD84;
         constexpr uintptr_t Modal = 0x6AD;
-        constexpr uintptr_t RichText = 0xC5E;
+        constexpr uintptr_t RichText = 0xC66;
         constexpr uintptr_t Selected = 0x6AE;
-        constexpr uintptr_t Text = 0xA48;
-        constexpr uintptr_t TextColor3 = 0xD60;
-        constexpr uintptr_t TextDirection = 0xC00;
-        constexpr uintptr_t TextScaled = 0xC56;
-        constexpr uintptr_t TextSize = 0xD84;
-        constexpr uintptr_t TextStrokeColor3 = 0xD6C;
-        constexpr uintptr_t TextStrokeTransparency = 0xD88;
-        constexpr uintptr_t TextTransparency = 0xD8C;
-        constexpr uintptr_t TextTruncate = 0xD90;
-        constexpr uintptr_t TextWrapped = 0xC58;
-        constexpr uintptr_t TextXAlignment = 0xD94;
-        constexpr uintptr_t TextYAlignment = 0xBA8;
+        constexpr uintptr_t Text = 0xA50;
+        constexpr uintptr_t TextColor3 = 0xD68;
+        constexpr uintptr_t TextDirection = 0xC08;
+        constexpr uintptr_t TextScaled = 0xA39;
+        constexpr uintptr_t TextSize = 0xD8C;
+        constexpr uintptr_t TextStrokeColor3 = 0xD74;
+        constexpr uintptr_t TextStrokeTransparency = 0xD90;
+        constexpr uintptr_t TextTransparency = 0xD94;
+        constexpr uintptr_t TextTruncate = 0xD98;
+        constexpr uintptr_t TextWrapped = 0xC60;
+        constexpr uintptr_t TextXAlignment = 0xD9C;
+        constexpr uintptr_t TextYAlignment = 0xBB0;
     }
 
     namespace TextLabel
     {
-        constexpr uintptr_t ContentText = 0x7C8;
+        constexpr uintptr_t ContentText = 0x7D0;
         constexpr uintptr_t Font = 0xEC0;
-        constexpr uintptr_t LineHeight = 0x8E0;
-        constexpr uintptr_t LocalizedText = 0x7C8;
-        constexpr uintptr_t MaxVisibleGraphemes = 0xAFC;
-        constexpr uintptr_t RichText = 0x9DE;
-        constexpr uintptr_t Text = 0x7C8;
-        constexpr uintptr_t TextColor3 = 0xAE0;
-        constexpr uintptr_t TextDirection = 0x980;
-        constexpr uintptr_t TextScaled = 0x9D6;
-        constexpr uintptr_t TextSize = 0xB04;
-        constexpr uintptr_t TextStrokeColor3 = 0xAEC;
-        constexpr uintptr_t TextStrokeTransparency = 0xB08;
-        constexpr uintptr_t TextTransparency = 0xB0C;
-        constexpr uintptr_t TextTruncate = 0xB10;
-        constexpr uintptr_t TextWrapped = 0x9D8;
-        constexpr uintptr_t TextXAlignment = 0xB14;
-        constexpr uintptr_t TextYAlignment = 0x928;
+        constexpr uintptr_t LineHeight = 0x8E8;
+        constexpr uintptr_t LocalizedText = 0x7D0;
+        constexpr uintptr_t MaxVisibleGraphemes = 0xB04;
+        constexpr uintptr_t RichText = 0x9E6;
+        constexpr uintptr_t Text = 0x7D0;
+        constexpr uintptr_t TextColor3 = 0xAE8;
+        constexpr uintptr_t TextDirection = 0x988;
+        constexpr uintptr_t TextScaled = 0x9DE;
+        constexpr uintptr_t TextSize = 0xB0C;
+        constexpr uintptr_t TextStrokeColor3 = 0xAF4;
+        constexpr uintptr_t TextStrokeTransparency = 0xB10;
+        constexpr uintptr_t TextTransparency = 0xB14;
+        constexpr uintptr_t TextTruncate = 0xB18;
+        constexpr uintptr_t TextWrapped = 0x9E0;
+        constexpr uintptr_t TextXAlignment = 0xB1C;
+        constexpr uintptr_t TextYAlignment = 0x930;
     }
 
     namespace Tool
     {
-        constexpr uintptr_t CanBeDropped = 0x4A8;
-        constexpr uintptr_t Enabled = 0x4A9;
-        constexpr uintptr_t Grip = 0x478;
-        constexpr uintptr_t GripForward = 0x490;
-        constexpr uintptr_t GripPos = 0x49C;
-        constexpr uintptr_t GripRight = 0x478;
-        constexpr uintptr_t GripUp = 0x484;
-        constexpr uintptr_t ManualActivationOnly = 0x4AA;
-        constexpr uintptr_t RequiresHandle = 0x4AB;
-        constexpr uintptr_t Tooltip = 0x458;
+        constexpr uintptr_t CanBeDropped = 0x4B0;
+        constexpr uintptr_t Enabled = 0x4B1;
+        constexpr uintptr_t Grip = 0x480;
+        constexpr uintptr_t GripForward = 0x498;
+        constexpr uintptr_t GripPos = 0x4A4;
+        constexpr uintptr_t GripRight = 0x480;
+        constexpr uintptr_t GripUp = 0x48C;
+        constexpr uintptr_t ManualActivationOnly = 0x4B2;
+        constexpr uintptr_t RequiresHandle = 0x4B3;
+        constexpr uintptr_t Tooltip = 0x460;
     }
 
     namespace Udata
@@ -1045,21 +1042,21 @@ namespace StructOffsets
 
     namespace Workspace
     {
-        constexpr uintptr_t CurrentCamera = 0x4A8;
-        constexpr uintptr_t ReadOnlyGravity = 0x9F8;
-        constexpr uintptr_t World = 0x408;
+        constexpr uintptr_t CurrentCamera = 0x4B0;
+        constexpr uintptr_t ReadOnlyGravity = 0xA00;
+        constexpr uintptr_t World = 0x410;
     }
 
     namespace World
     {
-        constexpr uintptr_t Gravity = 0x210;
-        constexpr uintptr_t Primitives = 0x298;
-        constexpr uintptr_t WorldSteps = 0x870;
+        constexpr uintptr_t Gravity = 0x298;
+        constexpr uintptr_t Primitives = 0x320;
+        constexpr uintptr_t WorldSteps = 0x8F8;
     }
 
     namespace WorldRoot
     {
-        constexpr uintptr_t RaycastBoundDesc = 0x700F000;
+        constexpr uintptr_t RaycastBoundDesc = 0x72B01C0;
         constexpr uintptr_t RaycastBoundFn = 0x80;
     }
 
@@ -1230,7 +1227,7 @@ namespace StructOffsets
         constexpr uintptr_t gap_2 = 0x680;
         constexpr uintptr_t gclist = 0x8;
         constexpr uintptr_t global = 0x68;
-        constexpr uintptr_t gt = 0x78;
+        constexpr uintptr_t gt = 0x50;
         constexpr uintptr_t isactive = 0x5;
         constexpr uintptr_t nCcalls = 0x30;
         constexpr uintptr_t namecall = 0x28;
@@ -1242,7 +1239,7 @@ namespace StructOffsets
         constexpr uintptr_t stacksize = 0x10;
         constexpr uintptr_t status = 0x3;
         constexpr uintptr_t top = 0x80;
-        constexpr uintptr_t userdata = 0x70;
+        constexpr uintptr_t userdata = 0x48;
     }
 
     namespace lua_UdataDirectAccessData

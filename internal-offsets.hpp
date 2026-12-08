@@ -1,5 +1,5 @@
 // Executor internal RVAs — Valkz Dumper
-// Roblox: version-a6be0dc9d0dd480e
+// Roblox: version-70bb79661b974de9
 // Resolved: 63
 
 #pragma once
@@ -19,24 +19,24 @@ namespace RBX
     inline const uintptr_t GetCapabilities = REBASE_RBX(0x1CA46D0);
     inline const uintptr_t GetCurrentThreadIdentity = REBASE_RBX(0x40D2A40);
     inline const uintptr_t GetIdentityStruct = REBASE_RBX(0x4170);
-    inline const uintptr_t GetLuaState = REBASE_RBX(0x72CB60);
+    inline const uintptr_t GetLuaState = REBASE_RBX(0x7CEE20);
     inline const uintptr_t GetProperty = REBASE_RBX(0x1CA2B00);
     inline const uintptr_t Impersonator = REBASE_RBX(0x2C608B0);
     inline const uintptr_t KTable = REBASE_RBX(0x7FAF260);
     inline const uintptr_t LuaVM_Load = REBASE_RBX(0x4021B10);
     inline const uintptr_t Luau_Execute = REBASE_RBX(0x26BDA30);
-    inline const uintptr_t NewInstance = REBASE_RBX(0x4A66850);
+    inline const uintptr_t NewInstance = REBASE_RBX(0x45CFB70);
     inline const uintptr_t OpCodeLookupTable = REBASE_RBX(0x6D45820);
     inline const uintptr_t Print = REBASE_RBX(0x1C68FE0);
     inline const uintptr_t PushInstance = REBASE_RBX(0x4013BA0);
     inline const uintptr_t ScriptContextResume = REBASE_RBX(0x40CBD40);
     inline const uintptr_t epochTime = REBASE_RBX(0x4781D40);
     inline const uintptr_t get_tss_data = REBASE_RBX(0x4170);
-    inline const uintptr_t loadsafe = REBASE_RBX(0x206F5D0);
+    inline const uintptr_t loadsafe = REBASE_RBX(0x2137A10);
     inline const uintptr_t luavm__load = REBASE_RBX(0x40D2498);
 
     // [TaskScheduler]
-    inline const uintptr_t RawScheduler = REBASE_RBX(0x8F17A58);
+    inline const uintptr_t RawScheduler = REBASE_RBX(0x9AAE938);
     inline const uintptr_t TaskCancel = REBASE_RBX(0x41876F0);
     inline const uintptr_t TaskDefer = REBASE_RBX(0x4186980);
     inline const uintptr_t TaskDelay = REBASE_RBX(0x4187180);

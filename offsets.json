@@ -2,8 +2,8 @@
   "metadata": {
     "dumper": "Valkz Dumper 1.0",
     "discord": "accused",
-    "roblox_version": "version-a6be0dc9d0dd480e",
-    "total_offsets": 875
+    "roblox_version": "version-70bb79661b974de9",
+    "total_offsets": 876
   },
   "offsets": {
     "Atmosphere": {
@@ -79,23 +79,24 @@
       "upvals": 24
     },
     "DataModel": {
-      "CreatorId": 400,
-      "GameId": 408,
-      "GameLoaded": 1464,
+      "CreatorId": 408,
+      "GameId": 416,
+      "GameLoaded": 1512,
       "JobId": 264,
-      "PlaceId": 416,
-      "ServerIP": 1440,
+      "PlaceId": 424,
+      "ServerIP": 1488,
       "Workspace": 360
     },
     "ExtraSpace": {
-      "IsCoreScript": 360,
+      "CoreState": 312,
+      "IsCoreScript": 304,
       "RequireBypass": 3012,
-      "ScriptContextToResume": 2272,
+      "ScriptContextToResume": 2536,
       "ScriptContextToState": 768,
       "WaitingHybridScriptsJobScriptContext": 448
     },
     "FakeDataModel": {
-      "Pointer": 150501000,
+      "Pointer": 162656136,
       "RealDataModel": 504
     },
     "FastClusterEntity": {
@@ -340,27 +341,27 @@
     "Lighting": {
       "Ambient": 184,
       "Atmosphere": 456,
-      "Brightness": 256,
+      "Brightness": 260,
       "ClockTime": 176,
       "ColorShift_Bottom": 196,
       "ColorShift_Top": 208,
-      "EnvironmentDiffuseScale": 260,
-      "EnvironmentSpecularScale": 264,
-      "ExposureCompensation": 268,
+      "EnvironmentDiffuseScale": 264,
+      "EnvironmentSpecularScale": 268,
+      "ExposureCompensation": 272,
       "FogColor": 220,
-      "FogEnd": 276,
-      "FogStart": 280,
-      "GlobalShadows": 292,
+      "FogEnd": 280,
+      "FogStart": 284,
+      "GlobalShadows": 296,
       "OutdoorAmbient": 232,
-      "ShadowSoftness": 296,
+      "ShadowSoftness": 300,
       "Sky": 440
     },
     "LightingParameters": {
-      "GeographicLatitude": 284,
+      "GeographicLatitude": 288,
       "LightColor": 332,
       "LightDirection": 344,
       "SkyAmbient": 320,
-      "SkyAmbient2": 288,
+      "SkyAmbient2": 292,
       "Source": 356,
       "TrueMoonPosition": 372,
       "TrueSunPosition": 360
@@ -370,7 +371,7 @@
     },
     "LocalScript": {
       "Bytecode": 376,
-      "Hash": 104
+      "Hash": 392
     },
     "LuaNode": {
       "key": 16,
@@ -390,27 +391,27 @@
       "tmcache": 3
     },
     "MaterialColors": {
-      "Asphalt": 240,
-      "Basalt": 231,
-      "Brick": 207,
-      "Cobblestone": 243,
-      "Concrete": 204,
-      "CrackedLava": 237,
-      "Glacier": 219,
-      "Grass": 198,
-      "Ground": 234,
-      "Ice": 246,
-      "LeafyGrass": 249,
-      "Limestone": 255,
-      "Mud": 228,
-      "Pavement": 258,
-      "Rock": 216,
-      "Salt": 252,
-      "Sand": 210,
-      "Sandstone": 225,
-      "Slate": 201,
-      "Snow": 222,
-      "WoodPlanks": 213
+      "Asphalt": 144,
+      "Basalt": 135,
+      "Brick": 111,
+      "Cobblestone": 147,
+      "Concrete": 108,
+      "CrackedLava": 141,
+      "Glacier": 123,
+      "Grass": 102,
+      "Ground": 138,
+      "Ice": 150,
+      "LeafyGrass": 153,
+      "Limestone": 159,
+      "Mud": 132,
+      "Pavement": 162,
+      "Rock": 120,
+      "Salt": 156,
+      "Sand": 114,
+      "Sandstone": 129,
+      "Slate": 105,
+      "Snow": 126,
+      "WoodPlanks": 117
     },
     "MaterialLayer": {
       "ColorData": 36,
@@ -554,16 +555,16 @@
       "is_once": 181
     },
     "Player": {
-      "AccountAge": 900,
-      "Character": 704,
+      "AccountAge": 916,
+      "Character": 720,
       "DisplayName": 288,
-      "HealthDisplayDistance": 960,
-      "LocaleId": 1888,
-      "MaxZoomDistance": 912,
-      "MinZoomDistance": 916,
-      "NameDisplayDistance": 976,
-      "Team": 768,
-      "TeamColor": 984,
+      "HealthDisplayDistance": 976,
+      "LocaleId": 1936,
+      "MaxZoomDistance": 928,
+      "MinZoomDistance": 932,
+      "NameDisplayDistance": 992,
+      "Team": 784,
+      "TeamColor": 1004,
       "UserId": 184
     },
     "Players": {
@@ -645,12 +646,12 @@
     },
     "ProximityPrompt": {
       "ActionText": 152,
-      "Enabled": 286,
-      "HoldDuration": 264,
-      "KeyboardKeyCode": 268,
-      "MaxActivationDistance": 272,
-      "ObjectText": 184,
-      "RequiresLineOfSight": 287
+      "Enabled": 318,
+      "HoldDuration": 296,
+      "KeyboardKeyCode": 300,
+      "MaxActivationDistance": 304,
+      "ObjectText": 216,
+      "RequiresLineOfSight": 319
     },
     "RenderQueue": {
       "AlwaysOnTop": 13,
@@ -679,7 +680,7 @@
       "InstanceDefiningCapabilities": 136,
       "_container": 8,
       "actor": 120,
-      "capabilities": 104,
+      "capabilities": 72,
       "field_0x28": 40,
       "field_0x40": 64,
       "field_0x50": 80,
@@ -693,14 +694,11 @@
       "field_0xa8": 168,
       "field_0xb0": 176,
       "gap_0": 165,
-      "identity": 72,
+      "identity": 48,
       "next": 0,
       "prev": 16,
-      "script": 88,
+      "script": 104,
       "shared": 24
-    },
-    "ScriptContext": {
-      "RequireBypass": 3012
     },
     "Seat": {
       "Occupant": 512
@@ -769,11 +767,12 @@
       "value": 0
     },
     "TaskScheduler": {
+      "Fps": 176,
       "JobEnd": 208,
       "JobName": 24,
       "JobStart": 200,
-      "JobTypeName": 248,
-      "Pointer": 150043224,
+      "JobTypeName": 24,
+      "Pointer": 162195768,
       "ScriptContext": 440,
       "TaskSchedulerTargetFps": 135282992
     },
@@ -797,58 +796,58 @@
     },
     "TextButton": {
       "AutoButtonColor": 1708,
-      "ContentText": 2632,
+      "ContentText": 2640,
       "Font": 4416,
-      "LineHeight": 2912,
-      "LocalizedText": 2632,
-      "MaxVisibleGraphemes": 3452,
+      "LineHeight": 2920,
+      "LocalizedText": 2640,
+      "MaxVisibleGraphemes": 3460,
       "Modal": 1709,
-      "RichText": 3166,
+      "RichText": 3174,
       "Selected": 1710,
-      "Text": 2632,
-      "TextColor3": 3424,
-      "TextDirection": 3072,
-      "TextScaled": 3158,
-      "TextSize": 3460,
-      "TextStrokeColor3": 3436,
-      "TextStrokeTransparency": 3464,
-      "TextTransparency": 3468,
-      "TextTruncate": 3472,
-      "TextWrapped": 3160,
-      "TextXAlignment": 3476,
-      "TextYAlignment": 2984
+      "Text": 2640,
+      "TextColor3": 3432,
+      "TextDirection": 3080,
+      "TextScaled": 2617,
+      "TextSize": 3468,
+      "TextStrokeColor3": 3444,
+      "TextStrokeTransparency": 3472,
+      "TextTransparency": 3476,
+      "TextTruncate": 3480,
+      "TextWrapped": 3168,
+      "TextXAlignment": 3484,
+      "TextYAlignment": 2992
     },
     "TextLabel": {
-      "ContentText": 1992,
+      "ContentText": 2000,
       "Font": 3776,
-      "LineHeight": 2272,
-      "LocalizedText": 1992,
-      "MaxVisibleGraphemes": 2812,
-      "RichText": 2526,
-      "Text": 1992,
-      "TextColor3": 2784,
-      "TextDirection": 2432,
-      "TextScaled": 2518,
-      "TextSize": 2820,
-      "TextStrokeColor3": 2796,
-      "TextStrokeTransparency": 2824,
-      "TextTransparency": 2828,
-      "TextTruncate": 2832,
-      "TextWrapped": 2520,
-      "TextXAlignment": 2836,
-      "TextYAlignment": 2344
+      "LineHeight": 2280,
+      "LocalizedText": 2000,
+      "MaxVisibleGraphemes": 2820,
+      "RichText": 2534,
+      "Text": 2000,
+      "TextColor3": 2792,
+      "TextDirection": 2440,
+      "TextScaled": 2526,
+      "TextSize": 2828,
+      "TextStrokeColor3": 2804,
+      "TextStrokeTransparency": 2832,
+      "TextTransparency": 2836,
+      "TextTruncate": 2840,
+      "TextWrapped": 2528,
+      "TextXAlignment": 2844,
+      "TextYAlignment": 2352
     },
     "Tool": {
-      "CanBeDropped": 1192,
-      "Enabled": 1193,
-      "Grip": 1144,
-      "GripForward": 1168,
-      "GripPos": 1180,
-      "GripRight": 1144,
-      "GripUp": 1156,
-      "ManualActivationOnly": 1194,
-      "RequiresHandle": 1195,
-      "Tooltip": 1112
+      "CanBeDropped": 1200,
+      "Enabled": 1201,
+      "Grip": 1152,
+      "GripForward": 1176,
+      "GripPos": 1188,
+      "GripRight": 1152,
+      "GripUp": 1164,
+      "ManualActivationOnly": 1202,
+      "RequiresHandle": 1203,
+      "Tooltip": 1120
     },
     "Udata": {
       "data": 16,
@@ -879,22 +878,22 @@
     "VisualEngine": {
       "Dimensions": 2832,
       "FakeDataModel": 2800,
-      "Pointer": 144733464,
+      "Pointer": 147945528,
       "RenderView": 3152,
       "ViewMatrix": 432
     },
     "Workspace": {
-      "CurrentCamera": 1192,
-      "ReadOnlyGravity": 2552,
-      "World": 1032
+      "CurrentCamera": 1200,
+      "ReadOnlyGravity": 2560,
+      "World": 1040
     },
     "World": {
-      "Gravity": 528,
-      "Primitives": 664,
-      "WorldSteps": 2160
+      "Gravity": 664,
+      "Primitives": 800,
+      "WorldSteps": 2296
     },
     "WorldRoot": {
-      "RaycastBoundDesc": 117501952,
+      "RaycastBoundDesc": 120259008,
       "RaycastBoundFn": 128
     },
     "global_State": {
@@ -1055,7 +1054,7 @@
       "gap_2": 1664,
       "gclist": 8,
       "global": 104,
-      "gt": 120,
+      "gt": 80,
       "isactive": 5,
       "nCcalls": 48,
       "namecall": 40,
@@ -1067,7 +1066,7 @@
       "stacksize": 16,
       "status": 3,
       "top": 128,
-      "userdata": 112
+      "userdata": 72
     },
     "lua_UdataDirectAccessData": {
       "field_0x0": 0,
